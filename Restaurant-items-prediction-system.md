@@ -10,4 +10,5 @@ Mitakus analytics is a German startup based in Munich that helps chefs and cante
 *  Built a model to predict the quantity of items sold, the number of guests along with the revenue on a daily basis.
 *  Implemented dashboards that track key business metrics and provide actionable insights.
 <br>
-** Keywords: ** Python | Time series forecasting | Regression analysis | XGBoost | Plotly | Flask
+
+**Keywords:** Python | Time series forecasting | Regression analysis | XGBoost | Plotly | Flask
