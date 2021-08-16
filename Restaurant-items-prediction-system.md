@@ -2,7 +2,6 @@
 
 _**December 2018 – May 2019**_
 
-<br><br>
 
 Data Science Internship Project @ Mitakus analytics
 <br><br>
