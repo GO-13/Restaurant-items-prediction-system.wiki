@@ -1,5 +1,5 @@
 # Restaurant items prediction system
-<br><br>
+<br>
 **_December 2018 – May 2019_**
 <br><br>
 Data Science Internship Project @ Mitakus analytics
